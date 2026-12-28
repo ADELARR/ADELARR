@@ -31,9 +31,9 @@ I focus on building reproducible, end-to-end **AI, Big Data, and secure software
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
 | **CVE Prioritization & Knowledge Graph (`i6-cve-prioritization`)** *(PFA S9)* | AI Agents · Knowledge Graphs · Cyber | `Neo4j 5.26` `LangGraph` `Ollama (qwen2.5:3b)` `Streamlit` `Python` | Links NVD, EPSS & MITRE ATT&CK to a 55-asset inventory with read-only Cypher agents, evaluated against isolated CISA KEV ground truth |
-| **UrgenceNet.ma — Hospital Big Data Pipeline** | Big Data · Streaming · Graphs | `Apache Kafka` `PySpark` `Spark SQL` `Delta Lake` `GraphX (Scala)` `Docker` | End-to-end batch & streaming pipeline processing 50,000 hospital ER/transfer events + topological anomaly analysis |
-| **Controlled Synthetic Medical Imaging** | Generative AI · Computer Vision | `PyTorch` `CVAE` `cGAN` `MedMNIST` `Streamlit` | Controlled synthetic generation comparing CVAE vs. cGAN under TSTR protocol with anti-memorization controls |
-| **AI Meeting Minutes Assistant** | NLP · Generative AI | `LangChain` `Ollama (qwen2.5:3b)` `Pydantic` `Streamlit` | Transforms meeting transcripts into schema-validated structured summaries and action items |
+| [**UrgenceNet.ma — Hospital Big Data Pipeline**](https://github.com/ADELARR/urgencenet-bigdata-pipeline) | Big Data · Streaming · Graphs | `Apache Kafka` `PySpark` `Spark SQL` `Delta Lake` `GraphX (Scala)` `Docker` | End-to-end batch & streaming pipeline processing 50,000 hospital ER/transfer events + topological anomaly analysis |
+| [**Controlled Synthetic Medical Imaging**](https://github.com/ADELARR/medical-synthetic-imaging-cvae-cgan) | Generative AI · Computer Vision | `PyTorch` `CVAE` `cGAN` `MedMNIST` `Streamlit` | Controlled synthetic generation comparing CVAE vs. cGAN under TSTR protocol with anti-memorization controls |
+| [**AI Meeting Minutes Assistant**](https://github.com/ADELARR/ai-meeting-minutes-assistant) | NLP · Generative AI | `LangChain` `Ollama (qwen2.5:3b)` `Pydantic` `Streamlit` | Transforms meeting transcripts into schema-validated structured summaries and action items |
 | **CV Management & Anonymization App** *(PROORGA Consulting)* | Full-Stack · Data Privacy | `Python` `SQL` `Web` | Automated masking of sensitive personal data for privacy-compliant recruitment workflows |
 | **Industrial Network Audit & Optimization** *(Groupe OCP)* | OT Networks · Security | `Modbus TCP/IP` `Wireshark/SPAN` `VLAN` `RSTP` | Audited DCS ↔ GE Multilin MM200/MM300 traffic and designed a resilient fiber-optic target architecture |
 
